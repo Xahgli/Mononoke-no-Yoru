@@ -1,0 +1,50 @@
+{
+    "dialogues": [
+        {
+            "text": "We are all going to die!! There's nothing we can do to stop the spirits!",
+            "options":[
+                {
+                    "text": "Sir, are you okay? Do you need help?",
+                    "nextDial": 1,
+                    "repChange": 0
+                },
+                {
+                    "text": "Oh, I think I've found the crazy one",
+                    "nextDial": 3,
+                    "repChange": 0
+                }
+            ],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "No, I don't need help, I couldn't be better!!",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Well, yes... I'll be the happiest when we're all dead!",
+            "options":[
+                {
+                    "text": "Sir, there's no need to say those things",
+                    "nextDial": 3,
+                    "repChange": 0
+                },
+                {
+                    "text": "Okay, you have to calm down right now",
+                    "nextDial": 3,
+                    "repChange": 0
+                }
+            ],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "HAHAHAHHAHAHAHA",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        }
+    ]
+}

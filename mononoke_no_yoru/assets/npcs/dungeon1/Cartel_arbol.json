@@ -1,0 +1,22 @@
+{
+    "dialogues": [
+        {
+            "text": "In this room you'll find an orb on a tree branch",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "When you hit it, you'll have some time to cross the door at the end",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "But be careful, if you're not fast enough you'll have to go all the way back",
+            "options":[],
+            "endsDial":true,
+            "repNeeded":0
+        }
+    ]
+}

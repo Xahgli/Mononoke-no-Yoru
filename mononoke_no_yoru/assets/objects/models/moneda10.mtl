@@ -1,0 +1,12 @@
+# Blender 4.3.2 MTL File: 'moneda5.blend'
+# www.blender.org
+
+newmtl bronce
+Ns 514.398987
+Ka 0.961905 0.961905 0.961905
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd moneda10_text.jpg

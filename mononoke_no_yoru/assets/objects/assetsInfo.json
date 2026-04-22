@@ -1,0 +1,85 @@
+{
+    "cube_3d" : {
+        "model" : {
+            "name" : "model_cube_3d",
+            "path" : "./assets/objects/models/cubo.obj"
+        },
+        "texture" : {
+            "name" : "",
+            "path" : ""
+        }
+    },
+    "sphere_3d" : {
+        "model" : {
+            "name" : "model_sphere_3d",
+            "path" : "./assets/objects/models/esfera.obj"
+        },
+        "texture" : {
+            "name" : "",
+            "path" : ""
+        }
+    },
+    "capsule_3d" : {
+        "model" : {
+            "name" : "model_capsule_3d",
+            "path" : "./assets/objects/models/capsule.obj"
+        },
+        "texture" : {
+            "name" : "",
+            "path" : ""
+        }
+    },
+    "rectangle_2d" : {
+        "model" : {
+            "name" : "model_rectangle",
+            "path" : "./assets/objects/models/plane.obj"
+        },
+        "texture" : {
+            "name" : "",
+            "path" : ""
+        }
+    },
+
+    "tako_3d" : {
+        "model" : {
+            "name" : "model_tako",
+            "path" : "./assets/objects/models/tako.obj"
+        },
+        "texture" : {
+            "name" : "texture_tako",
+            "path" : "./assets/objects/textures/tako.png"
+        }
+    },
+
+    "mc" : {
+        "model" : {
+            "name" : "model_mc",
+            "path" : "./assets/objects/models/mc.obj"
+        },
+        "texture" : {
+            "name" : "texture_mc",
+            "path" : "./assets/objects/textures/mc.png"
+        }
+    },
+
+    "logo" : {
+        "model" : {
+            "name" : "rectangle_2d",
+            "path" : "./assets/objects/models/plane.obj"
+        },
+        "texture" : {
+            "name" : "logo",
+            "path" : "./assets/objects/textures/logo.png"
+        }
+    },
+
+
+    "shader" : {
+        "vertex" : "./assets/objects/shaders/vertex.shader",
+        "fragment" : "./assets/objects/shaders/fragment.shader"
+    },
+    "shader_2d" : {
+        "vertex" : "./assets/objects/shaders/vertex2d.shader",
+        "fragment" : "./assets/objects/shaders/fragment2d.shader"
+    }
+}

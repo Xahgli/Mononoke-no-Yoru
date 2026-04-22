@@ -1,0 +1,805 @@
+{
+    "player": {
+        "x": -75.12,
+            "y": 12.53,
+            "z": -95.06,
+        "width":    0.58,
+        "height":   1.85,
+        "length":   1.72,
+        "maxMana":  100,
+        "cooldowns": [
+            0.75 
+            ,1.5
+            ,2.0,
+            3.0
+        ],
+        "maxLife":  50
+
+    },
+    "colliders": [
+        {
+            "name": "town/Collider",
+            "x": -75.12,
+            "y": -12.53,
+            "z": -95.06,
+            "width": 300,
+            "height": 2.0,
+            "length": 300,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "type": 1,
+            "textures": []
+        }
+    ],
+    "enemys": [],
+    "objects": [],
+    "render_only": [
+        {
+            "name": "town/Bridge",
+            "x": -23.2,
+            "y": -6.01,
+            "z": -151.22,
+            "width": 45.91,
+            "height": 10.49,
+            "length": 14.22,
+            "orien_x": 0.0,
+            "orien_y": 0.83,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Bridge_texture"
+            ]
+        },
+        {
+            "name": "town/Bridge",
+            "x": -148.01,
+            "y": -6.01,
+            "z": -96.52,
+            "width": 45.91,
+            "height": 10.49,
+            "length": 14.22,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Bridge_texture"
+            ]
+        },
+        {
+            "name": "town/Bridge",
+            "x": -23.2,
+            "y": -6.01,
+            "z": -35.35,
+            "width": 45.91,
+            "height": 10.49,
+            "length": 14.22,
+            "orien_x": 0.0,
+            "orien_y": -0.83,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Bridge_texture"
+            ]
+        },
+        {
+            "name": "town/Floor_1",
+            "x": -77.75,
+            "y": -26.3,
+            "z": -95.06,
+            "width": 142.23,
+            "height": 46.12,
+            "length": 142.23,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Rock_Wall_and_Path"
+            ]
+        },
+        {
+            "name": "town/Floor_10",
+            "x": -187.85,
+            "y": -34.98,
+            "z": -96.66,
+            "width": 58.12,
+            "height": 45.36,
+            "length": 38.34,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Rock_Wall_and_Path"
+            ]
+        },
+        {
+            "name": "town/Floor_2",
+            "x": -47.81,
+            "y": -9.61,
+            "z": -95.06,
+            "width": 28.64,
+            "height": 3.84,
+            "length": 28.64,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Rock_Wall_and_Path"
+            ]
+        },
+        {
+            "name": "town/Floor_3",
+            "x": -40.65,
+            "y": -5.77,
+            "z": -95.06,
+            "width": 14.32,
+            "height": 3.84,
+            "length": 28.64,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Floor_4",
+            "x": -1.75,
+            "y": -5.77,
+            "z": -95.06,
+            "width": 57.29,
+            "height": 11.53,
+            "length": 57.29,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Floor_5",
+            "x": 19.17,
+            "y": -34.6,
+            "z": 20.17,
+            "width": 270.09,
+            "height": 46.12,
+            "length": 185.09,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Floor_6",
+            "x": 22.25,
+            "y": -28.83,
+            "z": -208.28,
+            "width": 270.09,
+            "height": 46.12,
+            "length": 184.96,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Floor_7",
+            "x": -36.01,
+            "y": -9.61,
+            "z": -244.07,
+            "width": 41.54,
+            "height": 3.84,
+            "length": 42.17,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Floor_8",
+            "x": -30.19,
+            "y": -5.77,
+            "z": -248.24,
+            "width": 29.9,
+            "height": 3.84,
+            "length": 33.82,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Floor_9",
+            "x": 20.76,
+            "y": -5.77,
+            "z": -272.18,
+            "width": 143.51,
+            "height": 11.53,
+            "length": 65.74,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/House_1",
+            "x": 28.2,
+            "y": 13.55,
+            "z": -171.01,
+            "width": 34.02,
+            "height": 39.02,
+            "length": 25.52,
+            "orien_x": 0.0,
+            "orien_y": -2.08,
+            "orien_z": -0.0,
+            "scale_x": 1.24,
+            "scale_y": 1.24,
+            "scale_z": 1.24,
+            "textures": [
+                "town/House_1_texture"
+            ]
+        },
+        {
+            "name": "town/House_1",
+            "x": -48.77,
+            "y": 13.55,
+            "z": 20.09,
+            "width": 34.02,
+            "height": 39.02,
+            "length": 25.52,
+            "orien_x": 0.0,
+            "orien_y": -1.59,
+            "orien_z": -0.0,
+            "scale_x": 1.24,
+            "scale_y": 1.24,
+            "scale_z": 1.24,
+            "textures": [
+                "town/House_1_texture"
+            ]
+        },
+        {
+            "name": "town/House_1",
+            "x": -81.65,
+            "y": 8.63,
+            "z": -207.25,
+            "width": 27.35,
+            "height": 31.36,
+            "length": 20.51,
+            "orien_x": 0.0,
+            "orien_y": -2.08,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_1_texture"
+            ]
+        },
+        {
+            "name": "town/House_1",
+            "x": 17.99,
+            "y": 20.16,
+            "z": -255.94,
+            "width": 27.35,
+            "height": 31.36,
+            "length": 20.51,
+            "orien_x": 0.0,
+            "orien_y": -2.58,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_1_texture"
+            ]
+        },
+        {
+            "name": "town/House_2",
+            "x": -6.91,
+            "y": 9.23,
+            "z": -221.24,
+            "width": 28.46,
+            "height": 28.14,
+            "length": 19.39,
+            "orien_x": 0.0,
+            "orien_y": -0.45,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_2_texture"
+            ]
+        },
+        {
+            "name": "town/House_2",
+            "x": 55.91,
+            "y": 6.76,
+            "z": -212.43,
+            "width": 28.46,
+            "height": 28.14,
+            "length": 19.39,
+            "orien_x": 0.0,
+            "orien_y": -2.39,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_2_texture"
+            ]
+        },
+        {
+            "name": "town/House_2",
+            "x": -49.88,
+            "y": 9.23,
+            "z": 51.19,
+            "width": 28.46,
+            "height": 28.14,
+            "length": 19.39,
+            "orien_x": 0.0,
+            "orien_y": -0.45,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_2_texture"
+            ]
+        },
+        {
+            "name": "town/House_2",
+            "x": 55.47,
+            "y": 15.79,
+            "z": 35.57,
+            "width": 37.44,
+            "height": 37.02,
+            "length": 25.51,
+            "orien_x": 0.0,
+            "orien_y": -0.98,
+            "orien_z": -0.0,
+            "scale_x": 1.32,
+            "scale_y": 1.32,
+            "scale_z": 1.32,
+            "textures": [
+                "town/House_2_texture"
+            ]
+        },
+        {
+            "name": "town/House_3",
+            "x": 16.08,
+            "y": 6.42,
+            "z": -203.49,
+            "width": 30.08,
+            "height": 27.2,
+            "length": 14.88,
+            "orien_x": 0.0,
+            "orien_y": -1.04,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_3_texture"
+            ]
+        },
+        {
+            "name": "town/House_3",
+            "x": -45.38,
+            "y": 6.42,
+            "z": -278.55,
+            "width": 30.08,
+            "height": 27.2,
+            "length": 14.88,
+            "orien_x": 0.0,
+            "orien_y": -1.51,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_3_texture"
+            ]
+        },
+        {
+            "name": "town/House_3",
+            "x": 26.9,
+            "y": 6.42,
+            "z": -7.22,
+            "width": 30.08,
+            "height": 27.2,
+            "length": 14.88,
+            "orien_x": 0.0,
+            "orien_y": -1.04,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/House_3_texture"
+            ]
+        },
+        {
+            "name": "town/Mountain",
+            "x": 156.8,
+            "y": 12.91,
+            "z": -83.74,
+            "width": 348.94,
+            "height": 83.93,
+            "length": 300.44,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": ["town/Rock_Wall_and_Path"]
+        },
+        {
+            "name": "town/Tori_gate",
+            "x": 17.72,
+            "y": 25.41,
+            "z": -95.16,
+            "width": 37.95,
+            "height": 36.28,
+            "length": 14.39,
+            "orien_x": 0.0,
+            "orien_y": 1.57,
+            "orien_z": -0.0,
+            "scale_x": 1.7,
+            "scale_y": 1.7,
+            "scale_z": 1.7,
+            "textures": [
+                "town/Tori_texture"
+            ]
+        },
+        {
+            "name": "town/Tori_gate",
+            "x": 115.79,
+            "y": 69.84,
+            "z": -95.16,
+            "width": 37.95,
+            "height": 36.28,
+            "length": 14.39,
+            "orien_x": 0.0,
+            "orien_y": 1.57,
+            "orien_z": -0.0,
+            "scale_x": 1.7,
+            "scale_y": 1.7,
+            "scale_z": 1.7,
+            "textures": [
+                "town/Tori_texture"
+            ]
+        },
+        {
+            "name": "town/Tori_gate",
+            "x": -116.7,
+            "y": 13.88,
+            "z": -96.55,
+            "width": 37.95,
+            "height": 36.28,
+            "length": 14.39,
+            "orien_x": 0.0,
+            "orien_y": 1.57,
+            "orien_z": -0.0,
+            "scale_x": 1.7,
+            "scale_y": 1.7,
+            "scale_z": 1.7,
+            "textures": [
+                "town/Tori_texture"
+            ]
+        },
+        {
+            "name": "town/Tori_gate_simple",
+            "x": -1.27,
+            "y": 13.88,
+            "z": -174.31,
+            "width": 37.95,
+            "height": 36.28,
+            "length": 14.39,
+            "orien_x": 0.0,
+            "orien_y": 2.39,
+            "orien_z": -0.0,
+            "scale_x": 1.7,
+            "scale_y": 1.7,
+            "scale_z": 1.7,
+            "textures": [
+                "town/Tori_texture"
+            ]
+        },
+        {
+            "name": "town/Tori_gate_simple",
+            "x": -2.83,
+            "y": 13.88,
+            "z": -12.71,
+            "width": 37.95,
+            "height": 36.28,
+            "length": 14.39,
+            "orien_x": 0.0,
+            "orien_y": 0.73,
+            "orien_z": -0.0,
+            "scale_x": 1.7,
+            "scale_y": 1.7,
+            "scale_z": 1.7,
+            "textures": [
+                "town/Tori_texture"
+            ]
+        },
+        {
+            "name": "town/Tori_gate_simple",
+            "x": 66.6,
+            "y": 43.97,
+            "z": -95.16,
+            "width": 37.95,
+            "height": 36.28,
+            "length": 14.39,
+            "orien_x": 0.0,
+            "orien_y": 1.57,
+            "orien_z": -0.0,
+            "scale_x": 1.7,
+            "scale_y": 1.7,
+            "scale_z": 1.7,
+            "textures": [
+                "town/Tori_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_1",
+            "x": -55.42,
+            "y": 2.91,
+            "z": -44.58,
+            "width": 29.0,
+            "height": 27.98,
+            "length": 16.13,
+            "orien_x": 0.0,
+            "orien_y": 0.43,
+            "orien_z": -0.0,
+            "scale_x": 1.39,
+            "scale_y": 1.39,
+            "scale_z": 1.39,
+            "textures": [
+                "town/Tree1_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_1",
+            "x": 14.79,
+            "y": 10.15,
+            "z": -72.6,
+            "width": 20.38,
+            "height": 19.66,
+            "length": 11.33,
+            "orien_x": 0.0,
+            "orien_y": 2.32,
+            "orien_z": -0.0,
+            "scale_x": 0.98,
+            "scale_y": 0.98,
+            "scale_z": 0.98,
+            "textures": [
+                "town/Tree1_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_1",
+            "x": 82.78,
+            "y": 4.7,
+            "z": -228.11,
+            "width": 32.6,
+            "height": 31.45,
+            "length": 18.13,
+            "orien_x": 0.0,
+            "orien_y": 0.91,
+            "orien_z": -0.0,
+            "scale_x": 1.56,
+            "scale_y": 1.56,
+            "scale_z": 1.56,
+            "textures": [
+                "town/Tree1_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_1",
+            "x": -103.92,
+            "y": -0.46,
+            "z": -193.98,
+            "width": 22.23,
+            "height": 21.45,
+            "length": 12.37,
+            "orien_x": 0.0,
+            "orien_y": 2.49,
+            "orien_z": -0.0,
+            "scale_x": 1.07,
+            "scale_y": 1.07,
+            "scale_z": 1.07,
+            "textures": [
+                "town/Tree1_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_1",
+            "x": 37.58,
+            "y": 2.06,
+            "z": 16.63,
+            "width": 28.78,
+            "height": 27.76,
+            "length": 16.01,
+            "orien_x": 0.0,
+            "orien_y": 3.93,
+            "orien_z": -0.0,
+            "scale_x": 1.38,
+            "scale_y": 1.38,
+            "scale_z": 1.38,
+            "textures": [
+                "town/Tree1_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_3",
+            "x": -54.63,
+            "y": 6.64,
+            "z": -143.22,
+            "width": 26.02,
+            "height": 30.52,
+            "length": 23.93,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.32,
+            "scale_y": 1.32,
+            "scale_z": 1.32,
+            "textures": [
+                "town/Tree3_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_3",
+            "x": 23.58,
+            "y": 6.64,
+            "z": -36.2,
+            "width": 26.02,
+            "height": 30.52,
+            "length": 23.93,
+            "orien_x": 0.0,
+            "orien_y": 1.61,
+            "orien_z": -0.0,
+            "scale_x": 1.32,
+            "scale_y": 1.32,
+            "scale_z": 1.32,
+            "textures": [
+                "town/Tree3_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_3",
+            "x": 7.83,
+            "y": 6.64,
+            "z": -233.75,
+            "width": 26.02,
+            "height": 30.52,
+            "length": 23.93,
+            "orien_x": 0.0,
+            "orien_y": -0.34,
+            "orien_z": -0.0,
+            "scale_x": 1.32,
+            "scale_y": 1.32,
+            "scale_z": 1.32,
+            "textures": [
+                "town/Tree3_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_4",
+            "x": -32.57,
+            "y": -1.01,
+            "z": -69.2,
+            "width": 29.51,
+            "height": 18.8,
+            "length": 21.02,
+            "orien_x": 0.0,
+            "orien_y": -0.48,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Tree4_texture"
+            ]
+        },
+        {
+            "name": "town/Tree_4",
+            "x": -32.57,
+            "y": -1.01,
+            "z": -121.35,
+            "width": 29.51,
+            "height": 18.8,
+            "length": 21.02,
+            "orien_x": 0.0,
+            "orien_y": -2.14,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/Tree4_texture"
+            ]
+        },
+        {
+            "name": "town/Water",
+            "x": -71.74,
+            "y": -29.36,
+            "z": -100.72,
+            "width": 259.27,
+            "height": 0.0,
+            "length": 259.27,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [
+                "town/water_texture"
+            ]
+        }
+    ],
+    "lights": [
+        {
+            "name": "luz1",
+            "x": -75.12,
+            "y": 12.53,
+            "z": -95.06,
+            "width": 2,
+            "height": 2,
+            "length": 2,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [],
+
+            "strength": 20000,
+            "r": 1.0,
+            "g": 0.6,
+            "b": 0.3
+        }
+    ]
+}

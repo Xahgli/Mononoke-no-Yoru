@@ -1,0 +1,10 @@
+{
+    "dialogues": [
+        {
+            "text": "Hello",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        }
+    ]
+}

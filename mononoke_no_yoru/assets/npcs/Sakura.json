@@ -1,0 +1,64 @@
+{
+    "dialogues": [
+        {
+            "text": "This town wasn't this quiet before...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "But it all changed when the Yo-Kais invaded us.",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "People started to disappear, or worse...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "And now there's only a few of us left here in town",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Please, you have to help us getting rid of these evil spirits.",
+            "options":[
+                {
+                    "text": "Don't worry, I'll help you",
+                    "nextDial": 5,
+                    "repChange": 10
+                },
+                {
+                    "text": "Why would I? It's not my problem",
+                    "nextDial": 6,
+                    "repChange": -10
+
+                }
+            ],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Thank you so much. I knew we could trust you.",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        },
+        {
+            "text": "Well, you're also trapped here...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Anyways, I knew we couldn't trust you...",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        }
+    ]
+}

@@ -1,0 +1,89 @@
+{
+    "player": {
+        "x":        0,
+        "y":        60,
+        "z":        0,
+        "width":    0.58,
+        "height":   1.85,
+        "length":   1.72,
+        "maxMana":  100,
+        "cooldowns": [
+            0.75 
+            ,1.5
+            ,2.0,
+            10.0
+        ],
+        "maxLife":  50
+
+    },
+    
+    "enemys": [
+        {
+            "name": "dungeon1/ushi",
+            "x": -58.18,
+            "y": 10.00,
+            "z": 0,
+            "width": 5.27,
+            "height": 3.16,
+            "length": 7.17,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": -0.0,
+            "type": 2,
+            "CC": 5.0,
+            "CC2": 1.5,
+            "maxLife": 100.0,
+            "vMax": 20.0,
+            "fov": 60.0,
+            "visionDist": 30.0,
+            "patrol": [
+                -149.49,
+                -13.89,
+                279.07
+            ],
+            "arrivalRad": 1.0,
+            "time2A": 0.5,
+            "percepT": 0.1,
+            "safeDist": 15.0,
+            "radioDist": 0.0,
+            "textures": []
+        }
+
+    ],
+    "colliders": [
+        {
+            "type": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "width": 400,
+            "height": 5,
+            "length": 400,
+            "orien_y": 0.0
+        }
+    ],
+    "render_only": [],
+    "lights": [
+        {
+            "name": "luz1",
+            "x": 0,
+            "y": 20.0,
+            "z": 0,
+            "width": 2,
+            "height": 2,
+            "length": 2,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": -0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [],
+
+            "strength": 2000,
+            "r": 1.0,
+            "g": 0.6,
+            "b": 0.3
+        }
+    ]
+}

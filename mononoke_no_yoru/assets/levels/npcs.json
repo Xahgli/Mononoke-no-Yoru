@@ -1,0 +1,83 @@
+{
+    "player": {
+        "x":        0,
+        "y":        60,
+        "z":        0,
+        "width":    0.58,
+        "height":   1.85,
+        "length":   1.72,
+        "maxMana":  100,
+        "cooldowns": [
+            0.75 
+            ,1.5
+            ,2.0,
+            10.0
+        ],
+        "maxLife":  50
+
+    },
+
+    "enemies":[
+
+    ],
+
+    "colliders": [
+
+    ],
+
+    "objects": [
+
+    ],
+
+    "renders": [
+
+    ],
+
+    "lights": [
+        {
+            "name": "dungeon1/Point",
+            "x": 0.0,
+            "y": 80.0,
+            "z": 0.0,
+            "width": 0.0,
+            "height": 0.0,
+            "length": 0.0,
+            "orien_x": 0.0,
+            "orien_y": 0.0,
+            "orien_z": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "scale_z": 1.0,
+            "textures": [],
+            "strength": 11750,
+            "r": 1,
+            "g": 0.6,
+            "b": 0.1
+        }
+    ],
+
+    "npcs": [
+        {
+            "name": "Villager",
+            "type": 0,
+            "x": 0,
+            "y": 60,
+            "z": 30,
+            "width": 5.0,
+            "height": 8.0,
+            "length": 5.0,
+            "orien_y": 0.0
+        },
+        {
+            "name": "Kid",
+            "type": 0,
+            "x": 0,
+            "y": 60,
+            "z": -30,
+            "width": 5.0,
+            "height": 8.0,
+            "length": 5.0,
+            "orien_y": 0.0
+        }
+    ]
+}

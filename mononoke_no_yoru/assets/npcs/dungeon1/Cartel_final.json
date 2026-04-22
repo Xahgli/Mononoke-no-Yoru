@@ -1,0 +1,40 @@
+{
+    "dialogues": [
+        {
+            "text": "I don't know how I've got this far...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "But, hey! I knew you could do it, I had faith in you!",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "Anyways, I don't like the sound that's coming from the next room...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "I think it's their nest... I can hear a lot of those monsters...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "I have to go in there, there's no other way out...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "I don't think I'll make it... Please, be prepared before you go in there...",
+            "options":[],
+            "endsDial":true,
+            "repNeeded":0
+        }
+    ]
+}

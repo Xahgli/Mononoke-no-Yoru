@@ -1,0 +1,76 @@
+{
+    "dialogues": [
+        {
+            "text": "Yes, I have information of the Yo-Kais who live in that tree",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "But I don't know if I trust you enough to share it with you...",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        },
+        {
+            "text": "Oh, I see people really trust you... Okay, I'll give you some tips",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "There are some sprits that look like some kind of wheel...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "As long as you dodge them, you should be fine",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "Some of those spirits look like an octopus...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "If you're shot by them, you could get in trouble.",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "Remember you can get rid of those spirits with your spells",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "There are also some Yo-Kais that look like a spider...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "I don't have much info of what they do. You'll have to find out on your own",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 20
+        },
+        {
+            "text": "But be careful, they are the most dangerous...",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 20
+        },
+        {
+            "text": "Don't you dare ask me for information! We don't want you here",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": -20
+        }
+    ]
+}

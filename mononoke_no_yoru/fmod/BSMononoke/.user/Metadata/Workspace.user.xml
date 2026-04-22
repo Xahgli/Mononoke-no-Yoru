@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Workspace" id="{4e378e4f-90ba-47f2-ae17-f8bc63ba77e0}">
+		<relationship name="projectSettings">
+			<destination>{2de52f6c-ba57-4ca7-866f-f76efb46c373}</destination>
+		</relationship>
+		<relationship name="changelist">
+			<destination>{478047f1-75af-4333-b712-7b2a245bc21f}</destination>
+		</relationship>
+	</object>
+	<object class="ProjectSettings" id="{2de52f6c-ba57-4ca7-866f-f76efb46c373}">
+		<property name="openWindows">
+			<value>Event Editor 1</value>
+		</property>
+		<property name="windowLayout">
+			<value>AAAAAwAAABwARQB2AGUAbgB0ACAARQBkAGkAdABvAHIAIAAyAAAAQgHZ0MsAAwAAAAAA0wAAAJ4AAAT2AAADUQAAANUAAAC6AAAE9AAAA08AAAAAAAAAAAeAAAAA1QAAALoAAAT0AAADTwAAABwARQB2AGUAbgB0ACAARQBkAGkAdABvAHIAIAAxAAAAQgHZ0MsAAwAAAAAAAAAAAAAAAAd/AAAEEgAAAAAAAAAAAAAEGwAAAaUAAAAAAgAAAAeAAAAAAAAAABwAAAd/AAAEEgAAAB4ARQB2AGUAbgB0ACAAQgByAG8AdwBzAGUAcgAgADEAAABCAdnQywADAAAAAAIeAAAAxgAAA7EAAAOzAAACIAAAAOIAAAOvAAADsQAAAAAAAAAAB4AAAAIgAAAA4gAAA68AAAOx</value>
+		</property>
+		<relationship name="activePlatform">
+			<destination>{06f67c29-1b16-42c8-8ee9-2c5a42aa06b3}</destination>
+		</relationship>
+	</object>
+	<object class="WorkspaceChangelist" id="{478047f1-75af-4333-b712-7b2a245bc21f}" />
+</objects>

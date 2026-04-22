@@ -1,0 +1,33 @@
+{
+    "dialogues": [
+        {
+            "text": "Good morning, sir. How are you today?",
+            "options":[
+                {
+                    "text": "Fine, thanks for asking",
+                    "nextDial": 1,
+                    "repChange": 10
+                },
+                {
+                    "text": "Not your business",
+                    "nextDial": 2,
+                    "repChange": -10
+                }
+            ],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Good luck hunting Yo-kais",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        },
+        {
+            "text":"So rude!",
+            "options":[],
+            "endsDial":true,
+            "repNeeded": 0
+        }
+    ]
+}

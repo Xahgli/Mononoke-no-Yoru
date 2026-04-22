@@ -1,0 +1,69 @@
+{
+    "dialogues": [
+        {
+            "text": "Most of the Yo-Kais live in that giant tree on top of the hill",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "It was a sacred place for the people in town...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "But now, we can't get close to it without being attacked",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "We tried to fight them at first, but they are too powerful...",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "And we've already lost a lot of people, we can't risk losing any more",
+            "options":[
+                {
+                    "text": "I'll do whatever I can to help you",
+                    "nextDial": 5,
+                    "repChange":10
+                },
+                {
+                    "text": "Too bad for you",
+                    "nextDial": 8,
+                    "repChange": -10
+                }
+            ],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Thank you, we really appreciate it",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "I think there is someone who could tell you more about the Yo-Kais",
+            "options":[],
+            "endsDial": false,
+            "repNeeded": 0
+        },
+        {
+            "text": "Look for them, it will be very helpful",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        },
+        {
+            "text": "Yeah, I know... Bastard",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": 0
+        }
+    ]
+}

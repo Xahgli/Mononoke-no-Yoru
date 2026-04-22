@@ -1,0 +1,52 @@
+{
+    "dialogues": [
+        {
+            "text": "You shouldn't have come into this dungeon...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "But since you're here I'll give you some tips",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "You will find cristal orbs, like the one in this room, throughout the dungeon",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "If you hit them, some things might happen...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "You will also find chests with some items, you'll know what to do with those",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "I'll leave more tips on signs like this one. Read them if you need some clues",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "I don't think I'll be able to get out of here, I'm too weak for this...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "But if you do, the whole town will be saved. We have faith in you.",
+            "options":[],
+            "endsDial":true,
+            "repNeeded":0
+        }
+    ]
+}

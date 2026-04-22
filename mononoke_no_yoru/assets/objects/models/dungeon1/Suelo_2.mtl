@@ -1,0 +1,92 @@
+# Blender 3.6.2 MTL File: 'Dungeon1.blend'
+# www.blender.org
+
+newmtl Floor_Texture1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/texturas/3DS - The Legend of Zelda Ocarina of Time 3D - Kokiri Forest/000/s04_yuka_01r_4BA80.png
+
+newmtl Floor_Texture2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Forest_wall_2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/texturas/Texturas que quiero/Forest_Wall2.png
+
+newmtl Spiderweb_1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/texturas/Texturas que quiero/Spiderweb_1.png
+
+newmtl Tree1_Texture
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/props/Tree1_texture.png
+
+newmtl Tree2_texture
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/props/Tree2_texture.png
+
+newmtl Tree_Without_Bark
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/texturas/Texturas que quiero/Wood_Without_Bark.png
+
+newmtl Tree_wall_1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/texturas/Texturas que quiero/Forest_Wall1.png
+
+newmtl Tree_wall_2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Usuario/Desktop/Modelos 3D/texturas/Texturas que quiero/Forest_Wall1_5.png

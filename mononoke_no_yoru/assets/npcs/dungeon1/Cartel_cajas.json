@@ -1,0 +1,22 @@
+{
+    "dialogues": [
+        {
+            "text": "There's no exit door in this room...",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "But do you see those boxes?",
+            "options":[],
+            "endsDial":false,
+            "repNeeded":0
+        },
+        {
+            "text": "You have to move them in the right order so you can reach that high ledge",
+            "options":[],
+            "endsDial":true,
+            "repNeeded":0
+        }
+    ]
+}

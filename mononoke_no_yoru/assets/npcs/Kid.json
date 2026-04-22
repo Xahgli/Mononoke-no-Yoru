@@ -1,0 +1,22 @@
+{
+    "dialogues": [
+        {
+            "text": "Hello, sir",
+            "options":[],
+            "endsDial":true,
+            "repNeeded": 0
+        },
+        {
+            "text": "My father told me not to speak with you...",
+            "options":[],
+            "endsDial": true,
+            "repNeeded": -10
+        },
+        {
+            "text": "Heyy! Do you want to play with me and my friends?",
+            "options":[],
+            "endsDial":true,
+            "repNeeded": 10
+        }
+    ]
+}
